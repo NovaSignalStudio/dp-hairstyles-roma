@@ -1,0 +1,1 @@
+Sito statico. Carica index.html, style.css, script.js e videohero.mp4 nella root GitHub Pages.
